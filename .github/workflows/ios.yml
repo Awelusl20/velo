@@ -1,0 +1,72 @@
+# Builds the iPhone app on a GitHub Mac, runs the ride test in the simulator,
+# and publishes the screenshots and any build errors to the ci-results branch.
+name: iOS
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  test:
+    runs-on: macos-15
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Make the Xcode project
+        run: |
+          brew install xcodegen
+          cd ios && xcodegen
+
+      - name: Pick an iPhone simulator
+        id: sim
+        run: |
+          xcodebuild -version
+          udid=$(xcrun simctl list devices available -j | python3 -c '
+          import json, sys
+          devices = json.load(sys.stdin)["devices"]
+          phones = [(runtime, d) for runtime, ds in devices.items() if ".iOS-" in runtime for d in ds if d["name"].startswith("iPhone")]
+          phones.sort(key=lambda p: ([int(x) for x in p[0].split(".iOS-")[1].split("-")], "Pro Max" in p[1]["name"]))
+          print(phones[-1][1]["udid"]); print(phones[-1], file=sys.stderr)')
+          echo "udid=$udid" >> "$GITHUB_OUTPUT"
+
+      - name: Build and test
+        run: |
+          mkdir -p out
+          set +e
+          xcodebuild test -project ios/Velo.xcodeproj -scheme Velo \
+            -destination "id=${{ steps.sim.outputs.udid }}" -resultBundlePath out/result.xcresult \
+            CODE_SIGN_STYLE=Manual CODE_SIGN_IDENTITY=- DEVELOPMENT_TEAM= > out/build.log 2>&1
+          status=$?
+          grep -E "error:|Test Case|\*\* (BUILD|TEST)" out/build.log | tail -n 80
+          exit $status
+
+      - name: Export screenshots
+        if: always()
+        run: |
+          mkdir -p out/shots
+          if [ -d out/result.xcresult ]; then xcrun xcresulttool export attachments --path out/result.xcresult --output-path out/shots || true; fi
+
+      - name: Keep the full results
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: results
+          path: out
+
+      - name: Publish to the ci-results branch
+        if: always()
+        run: |
+          cd out
+          [ -f build.log ] && tail -n 300 build.log > build-tail.log
+          [ -f build.log ] && (grep -E "error:|warning:" build.log | sort -u | head -n 200 > problems.log || true)
+          rm -rf result.xcresult build.log
+          echo "${{ job.status }} ${GITHUB_SHA::7} $(date -u +%FT%TZ)" > status.txt
+          git init -q -b ci-results
+          git add -A
+          git -c user.name="ci" -c user.email="ci@users.noreply.github.com" commit -qm "Results for ${GITHUB_SHA::7}"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" ci-results
