@@ -189,6 +189,7 @@ dialog p{margin:8px 0 18px;color:var(--muted)}
     </section>
 
     <details><summary>Connection details</summary><pre id="diag">Nothing connected yet.</pre>
+      <button class="btn" id="copyDiag">Copy details</button>
       <button class="link" id="anyBtn">My bike isn't in the list: show every Bluetooth device</button></details>
   </div>
 
@@ -380,52 +381,65 @@ async function listen(server,svc,chr,fn,found){
   const c = await within(s.getCharacteristic(chr),8000);
   c.addEventListener('characteristicvaluechanged',fn); await c.startNotifications();
 }
+// Step-by-step connection log, shown under "Connection details" so a failing bike can be diagnosed.
+const btLog=[];
+const errText = e => e ? `${e.name||'Error'}${e.message?': '+e.message:''}` : 'unknown error';
+function blog(m){ btLog.push(`${new Date().toLocaleTimeString('en-GB')} ${m}`); if(btLog.length>60) btLog.shift(); }
+const uuid16 = n => n.toString(16).padStart(8,'0')+'-0000-1000-8000-00805f9b34fb';
+const shortId = u => { u=String(u).toLowerCase(); return u.endsWith('-0000-1000-8000-00805f9b34fb') ? u.slice(4,8).toUpperCase() : u.slice(0,8); };
 async function openBike(){
-  const server = await bike.dev.gatt.connect(); bike.found=[]; let ok=0, lastErr, seen=false;
-  resetRevs();
+  blog(`Opening ${bike.dev.name||'unnamed device'}`);
+  const server = await within(bike.dev.gatt.connect(),20000); bike.found=[]; let ok=0, lastErr, seen=false;
+  blog('Connected. Reading its services'); resetRevs();
+  let list=null;   // services the device has, when the browser can list them; saves waiting on ones it lacks
+  try{ list=(await within(server.getPrimaryServices(),10000)).map(s=>String(s.uuid).toLowerCase()); blog(`Services: ${list.map(shortId).join(', ')||'none'}`); }
+  catch(e){ blog(`Could not list services (${errText(e)}). Trying each one`); }
   for(const [svc,chr,fn,name] of BIKE){
-    try{ await listen(server,svc,chr,fn,()=>seen=true); ok++; bike.found.push(name); }
-    catch(e){ lastErr=e; }
+    if(list && !list.includes(uuid16(svc))) continue;
+    try{ await listen(server,svc,chr,fn,()=>seen=true); ok++; bike.found.push(name); blog(`Receiving ${name.toLowerCase()} data`); }
+    catch(e){ lastErr=e; blog(`${name}: ${errText(e)}`); }
   }
   if(!ok){
+    if(list){ const e=new Error(); e.name='NoBikeData'; e.own=list.map(shortId).filter(s=>!['1800','1801','180A','180F','180D'].includes(s)); throw e; }
     if(seen || !bike.dev?.gatt.connected) throw lastErr;
     const own=[]; for(const s of VENDOR){ try{ await within(server.getPrimaryService(s),3000); own.push(typeof s==='number'?s.toString(16).toUpperCase():s.slice(0,8)); }catch{} }
     const e=new Error(); e.name='NoBikeData'; e.own=own; throw e;
   }
 }
-async function openStrap(){ const s=await strap.dev.gatt.connect(); await listen(s,0x180D,0x2A37,onHr); }
+async function openStrap(){ blog(`Opening ${strap.dev.name||'heart rate strap'}`); const s=await within(strap.dev.gatt.connect(),20000); await listen(s,0x180D,0x2A37,onHr); blog('Receiving heart rate'); }
 
 function explain(e,what){
   if(e.name==='NoBikeData') return `This device connected but doesn't send standard bike data (FTMS, cycling power, or speed and cadence).` +
     (e.own.length ? ` It uses its maker's own format (${e.own.join(', ')}), which this app can't read yet.` : ` Check that you picked the bike, not another device.`);
   if(e.name==='SecurityError') return IOS ? 'Bluetooth is blocked for this app. In iPhone Settings, open Bluefy and turn on Bluetooth.' : 'The browser blocked Bluetooth on this page. Open the file directly in Edge or Chrome.';
-  return `Couldn't connect to the ${what}. Pedal to wake it up, close any other app using it (Zwift, Kinomap, the maker's app), then try again.`;
+  return `Couldn't connect to the ${what}. Pedal to wake it up, close any other app using it (Zwift, Kinomap, the maker's app), then try again. If it still fails, open Connection details at the bottom of this page and copy the text.`;
 }
 async function connect(link,open,what,options){
   $('connErr').hidden=true;
   if(link.dev){ const d=link.dev; link.dev=null; link.on=false; link.busy=false; try{d.gatt.disconnect()}catch{} if(link===bike){ clearLive(); if(state==='riding') pause(false); } else delete live.h; render(); return; }
   if(NATIVE) return pickDevice(link,what,options.acceptAllDevices);
   let dev;
+  blog(`Looking for a ${what}${options.acceptAllDevices?' (all devices)':''}`);
   try{ dev = await navigator.bluetooth.requestDevice(options); }
-  catch(e){ if(!/NotFound|Abort/.test(e?.name) && !/cancel/i.test(e?.message||e)) showErr(explain(e||{},what)); return; }  // picker closed
+  catch(e){ blog(`Device list closed: ${errText(e)}`); if(!/NotFound|Abort/.test(e?.name) && !/cancel/i.test(e?.message||e)) showErr(explain(e||{},what)); return; }  // picker closed
   if(link===bike) stopDemo();
   link.dev=dev; link.busy=true; render();
   if(!dev._velo){ dev._velo=true; dev.addEventListener('gattserverdisconnected',()=>lost(link,open,dev)); }
   try{ await open(); if(link.dev===dev) link.on=true; }
-  catch(e){ console.warn(e); if(link.dev===dev){ link.dev=null; showErr(explain(e,what)); } try{dev.gatt.disconnect()}catch{} }
+  catch(e){ console.warn(e); blog(`Failed: ${errText(e)}`); if(link.dev===dev){ link.dev=null; showErr(explain(e,what)); } try{dev.gatt.disconnect()}catch{} }
   if(link.dev===dev||!link.dev) link.busy=false; render();
 }
 async function lost(link,open,dev){
   if(link.dev!==dev || !link.on) return;        // user disconnected, or first connection still opening
-  link.on=false; link.busy=true; if(link===bike) clearLive(); render();
+  link.on=false; link.busy=true; if(link===bike) clearLive(); blog(`Lost ${dev.name||'device'}. Reconnecting`); render();
   for(let d=1000; link.dev===dev; d=Math.min(d*2,10000)){
     await wait(d); if(link.dev!==dev) return;
-    try{ await open(); if(link.dev!==dev) return; if(!dev.gatt.connected) continue; link.on=true; link.busy=false; render(); return; }catch(e){ console.warn('reconnect',e.name); }
+    try{ await open(); if(link.dev!==dev) return; if(!dev.gatt.connected) continue; link.on=true; link.busy=false; render(); return; }catch(e){ blog(`Reconnect failed: ${errText(e)}`); }
   }
 }
 function showErr(t){ $('connErr').textContent=t; $('connErr').hidden=false; }
 const optionalServices = [...BIKE.map(b=>b[0]),...VENDOR];
-$('bikeBtn').onclick = ()=> connect(bike,openBike,'bike',{filters:BIKE.map(b=>({services:[b[0]]})),optionalServices});
+$('bikeBtn').onclick = ()=> connect(bike,openBike,'bike',IOS?{acceptAllDevices:true,optionalServices}:{filters:BIKE.map(b=>({services:[b[0]]})),optionalServices});
 $('anyBtn').onclick = ()=> { if(bike.dev) return toast('Disconnect the current bike first.'); connect(bike,openBike,'bike',{acceptAllDevices:true,optionalServices}); };
 $('hrBtn').onclick = ()=> connect(strap,openStrap,'heart rate strap',{filters:[{services:[0x180D]}]});
 
@@ -448,7 +462,7 @@ const veloNative = window.veloNative = {
     if(e.ev==='data'){ const b=atob(e.bytes), u=new Uint8Array(b.length); for(let i=0;i<b.length;i++) u[i]=b.charCodeAt(i); if(link.dev) CHARS[e.chr]?.({target:{value:new DataView(u.buffer)}}); }
     else if(e.ev==='found'){
       if(!picking || [...$('pickL').children].some(b=>b.dataset.id===e.id)) return;
-      $('pickL').append(h('button',{class:'btn','data-id':e.id,on:{click(){
+      $('pickL')[e.fit?'prepend':'append'](h('button',{class:'btn','data-id':e.id,on:{click(){
         if(!picking) return; const {link,kind}=picking; $('pick').close(); if(link===bike){ stopDemo(); resetRevs(); }
         nativeLink(link,kind,e.id,e.name); link.busy=true; native({cmd:'connect',kind,id:e.id}); render(); }}},e.name));
     }
@@ -482,7 +496,7 @@ else if(!navigator.bluetooth){
     ? 'Brave turns Bluetooth off for web pages. Open this file in Microsoft Edge instead, or enable brave://flags/#brave-web-bluetooth-api and restart Brave.'
     : 'This browser can\'t use Bluetooth from a page. Open this file in Microsoft Edge or Chrome on a computer or Android phone. Safari and Firefox don\'t support it.';
   $('support').hidden=false;
-} else navigator.bluetooth.getAvailability?.().then(ok=>{ if(!ok){ $('support').textContent='Bluetooth looks switched off on this device. Turn it on in your system settings, then connect.'; $('support').hidden=false; } }).catch(()=>{});
+} else if(!IOS) navigator.bluetooth.getAvailability?.().then(ok=>{ if(!ok){ $('support').textContent='Bluetooth looks switched off on this device. Turn it on in your system settings, then connect.'; $('support').hidden=false; } }).catch(()=>{});
 navigator.bluetooth?.addEventListener?.('availabilitychanged',e=>{ if(e.value) $('support').hidden=true; });
 
 /* ---------- demo: sends real FTMS packets through the same decoder ---------- */
@@ -610,9 +624,10 @@ function render(){
   }
   if(!$('diag').closest('details').open) return;
   $('diag').textContent = [bike.dev?`Bike: ${bike.dev.name||'unnamed'}\nServices: ${bike.found.join(', ')||'none yet'}`:'Bike: not connected',
-    ...Object.entries(packets).map(([k,v])=>`${k}: ${v}`)].join('\n');
+    ...Object.entries(packets).map(([k,v])=>`${k}: ${v}`),'',`Browser: ${navigator.userAgent}`,'',...btLog].join('\n');
 }
 $('diag').closest('details').addEventListener('toggle',render);
+$('copyDiag').onclick = ()=>{ render(); const t=$('diag').textContent; (navigator.clipboard?.writeText(t)||Promise.reject()).then(()=>toast('Copied. Paste it in your message.'),()=>{ getSelection().selectAllChildren($('diag')); toast('Select the text above and copy it.'); }); };
 
 /* ---------- charts ---------- */
 const NS='http://www.w3.org/2000/svg';
