@@ -50,6 +50,10 @@ targets:
     type: bundle.ui-testing
     platform: iOS
     sources: [UITests]
+    settings:
+      base:
+        GENERATE_INFOPLIST_FILE: YES
+        PRODUCT_BUNDLE_IDENTIFIER: io.github.awelusl20.velo.uitests
     dependencies:
       - target: Velo
 schemes:
