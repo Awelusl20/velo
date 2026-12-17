@@ -90,8 +90,9 @@ final class Bluetooth: NSObject, BikeLink, CBCentralManagerDelegate, CBPeriphera
         }
         guard on, let kind = wantedScan else { return }
         found = [:]
-        let services = Self.measurements[kind]?.keys.map { CBUUID(string: $0) }   // nil for "any": list everything
-        central.scanForPeripherals(withServices: services)
+        // Many bikes don't advertise their fitness service, so for a bike list every named device
+        // and let the page put the ones that do advertise it first. Heart rate straps always advertise theirs.
+        central.scanForPeripherals(withServices: kind == "hr" ? [CBUUID(string: "180D")] : nil)
     }
 
     func centralManagerDidUpdateState(_ central: CBCentralManager) {
@@ -103,11 +104,13 @@ final class Bluetooth: NSObject, BikeLink, CBCentralManagerDelegate, CBPeriphera
 
     func centralManager(_ central: CBCentralManager, didDiscover peripheral: CBPeripheral, advertisementData: [String: Any], rssi: NSNumber) {
         let name = advertisementData[CBAdvertisementDataLocalNameKey] as? String ?? peripheral.name
-        if name == nil && wantedScan == "any" { return }
+        let advertised = (advertisementData[CBAdvertisementDataServiceUUIDsKey] as? [CBUUID] ?? []).map(\.uuidString)
+        let fitness = advertised.contains { Self.measurements["bike"]?[$0] != nil || $0 == "180D" }
+        if name == nil && !fitness { return }
         let id = peripheral.identifier.uuidString, label = name ?? "Unnamed device"
         guard found[id] == nil else { return }
         found[id] = (peripheral, label)
-        emit(["ev": "found", "id": id, "name": label])
+        emit(["ev": "found", "id": id, "name": label, "fit": fitness])
     }
 
     // MARK: connection
