@@ -1,0 +1,300 @@
+    cd /Users/runner/work/velo/velo/ios
+    /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsnltrainingprocessor --infoplist-path /Users/runner/Library/Developer/Xcode/DerivedData/Velo-bqluyzcgaxoeurfekzljsxpqxkzb/Build/Products/Debug-iphonesimulator/Velo.app/Info.plist --temp-dir-path /Users/runner/Library/Developer/Xcode/DerivedData/Velo-bqluyzcgaxoeurfekzljsxpqxkzb/Build/Intermediates.noindex/Velo.build/Debug-iphonesimulator/Velo.build/ssu --bundle-id io.github.awelusl20.velo --product-path /Users/runner/Library/Developer/Xcode/DerivedData/Velo-bqluyzcgaxoeurfekzljsxpqxkzb/Build/Products/Debug-iphonesimulator/Velo.app --extracted-metadata-path /Users/runner/Library/Developer/Xcode/DerivedData/Velo-bqluyzcgaxoeurfekzljsxpqxkzb/Build/Products/Debug-iphonesimulator/Velo.app/Metadata.appintents --metadata-file-list /Users/runner/Library/Developer/Xcode/DerivedData/Velo-bqluyzcgaxoeurfekzljsxpqxkzb/Build/Intermediates.noindex/Velo.build/Debug-iphonesimulator/Velo.build/Velo.DependencyMetadataFileList --archive-ssu-assets
+2026-12-17 22:13:52.089 appintentsnltrainingprocessor[2440:10489] Parsing options for appintentsnltrainingprocessor
+2026-12-17 22:13:52.095 appintentsnltrainingprocessor[2440:10489] No AppShortcuts found - Skipping.
+
+CodeSign /Users/runner/Library/Developer/Xcode/DerivedData/Velo-bqluyzcgaxoeurfekzljsxpqxkzb/Build/Products/Debug-iphonesimulator/Velo.app/Velo.debug.dylib (in target 'Velo' from project 'Velo')
+    cd /Users/runner/work/velo/velo/ios
+    
+    Signing Identity:     "Sign to Run Locally"
+    
+    /usr/bin/codesign --force --sign - --timestamp\=none --generate-entitlement-der /Users/runner/Library/Developer/Xcode/DerivedData/Velo-bqluyzcgaxoeurfekzljsxpqxkzb/Build/Products/Debug-iphonesimulator/Velo.app/Velo.debug.dylib
+
+CodeSign /Users/runner/Library/Developer/Xcode/DerivedData/Velo-bqluyzcgaxoeurfekzljsxpqxkzb/Build/Products/Debug-iphonesimulator/Velo.app/__preview.dylib (in target 'Velo' from project 'Velo')
+    cd /Users/runner/work/velo/velo/ios
+    
+    Signing Identity:     "Sign to Run Locally"
+    
+    /usr/bin/codesign --force --sign - --timestamp\=none --generate-entitlement-der /Users/runner/Library/Developer/Xcode/DerivedData/Velo-bqluyzcgaxoeurfekzljsxpqxkzb/Build/Products/Debug-iphonesimulator/Velo.app/__preview.dylib
+
+CodeSign /Users/runner/Library/Developer/Xcode/DerivedData/Velo-bqluyzcgaxoeurfekzljsxpqxkzb/Build/Products/Debug-iphonesimulator/Velo.app (in target 'Velo' from project 'Velo')
+    cd /Users/runner/work/velo/velo/ios
+    
+    Signing Identity:     "Sign to Run Locally"
+    
+    /usr/bin/codesign --force --sign - --entitlements /Users/runner/Library/Developer/Xcode/DerivedData/Velo-bqluyzcgaxoeurfekzljsxpqxkzb/Build/Intermediates.noindex/Velo.build/Debug-iphonesimulator/Velo.build/Velo.app.xcent --timestamp\=none --generate-entitlement-der /Users/runner/Library/Developer/Xcode/DerivedData/Velo-bqluyzcgaxoeurfekzljsxpqxkzb/Build/Products/Debug-iphonesimulator/Velo.app
+
+RegisterExecutionPolicyException /Users/runner/Library/Developer/Xcode/DerivedData/Velo-bqluyzcgaxoeurfekzljsxpqxkzb/Build/Products/Debug-iphonesimulator/Velo.app (in target 'Velo' from project 'Velo')
+    cd /Users/runner/work/velo/velo/ios
+    builtin-RegisterExecutionPolicyException /Users/runner/Library/Developer/Xcode/DerivedData/Velo-bqluyzcgaxoeurfekzljsxpqxkzb/Build/Products/Debug-iphonesimulator/Velo.app
+
+Validate /Users/runner/Library/Developer/Xcode/DerivedData/Velo-bqluyzcgaxoeurfekzljsxpqxkzb/Build/Products/Debug-iphonesimulator/Velo.app (in target 'Velo' from project 'Velo')
+    cd /Users/runner/work/velo/velo/ios
+    builtin-validationUtility /Users/runner/Library/Developer/Xcode/DerivedData/Velo-bqluyzcgaxoeurfekzljsxpqxkzb/Build/Products/Debug-iphonesimulator/Velo.app -infoplist-subpath Info.plist
+
+Touch /Users/runner/Library/Developer/Xcode/DerivedData/Velo-bqluyzcgaxoeurfekzljsxpqxkzb/Build/Products/Debug-iphonesimulator/Velo.app (in target 'Velo' from project 'Velo')
+    cd /Users/runner/work/velo/velo/ios
+    /usr/bin/touch -c /Users/runner/Library/Developer/Xcode/DerivedData/Velo-bqluyzcgaxoeurfekzljsxpqxkzb/Build/Products/Debug-iphonesimulator/Velo.app
+
+ProcessInfoPlistFile /Users/runner/Library/Developer/Xcode/DerivedData/Velo-bqluyzcgaxoeurfekzljsxpqxkzb/Build/Products/Debug-iphonesimulator/VeloUITests-Runner.app/PlugIns/VeloUITests.xctest/Info.plist /Users/runner/Library/Developer/Xcode/DerivedData/Velo-bqluyzcgaxoeurfekzljsxpqxkzb/Build/Intermediates.noindex/Velo.build/Debug-iphonesimulator/VeloUITests.build/empty-VeloUITests.plist (in target 'VeloUITests' from project 'Velo')
+    cd /Users/runner/work/velo/velo/ios
+    builtin-infoPlistUtility /Users/runner/Library/Developer/Xcode/DerivedData/Velo-bqluyzcgaxoeurfekzljsxpqxkzb/Build/Intermediates.noindex/Velo.build/Debug-iphonesimulator/VeloUITests.build/empty-VeloUITests.plist -producttype com.apple.product-type.bundle.ui-testing -expandbuildsettings -format binary -platform iphonesimulator -additionalcontentfile /Users/runner/Library/Developer/Xcode/DerivedData/Velo-bqluyzcgaxoeurfekzljsxpqxkzb/Build/Intermediates.noindex/Velo.build/Debug-iphonesimulator/VeloUITests.build/ProductTypeInfoPlistAdditions.plist -o /Users/runner/Library/Developer/Xcode/DerivedData/Velo-bqluyzcgaxoeurfekzljsxpqxkzb/Build/Products/Debug-iphonesimulator/VeloUITests-Runner.app/PlugIns/VeloUITests.xctest/Info.plist
+
+SwiftDriverJobDiscovery normal arm64 Emitting module for VeloUITests (in target 'VeloUITests' from project 'Velo')
+
+SwiftDriver\ Compilation\ Requirements VeloUITests normal arm64 com.apple.xcode.tools.swift.compiler (in target 'VeloUITests' from project 'Velo')
+    cd /Users/runner/work/velo/velo/ios
+    builtin-Swift-Compilation-Requirements -- /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name VeloUITests -Onone -enforce-exclusivity\=checked @/Users/runner/Library/Developer/Xcode/DerivedData/Velo-bqluyzcgaxoeurfekzljsxpqxkzb/Build/Intermediates.noindex/Velo.build/Debug-iphonesimulator/VeloUITests.build/Objects-normal/arm64/VeloUITests.SwiftFileList -DDEBUG -module-alias Testing\=_Testing_Unavailable -plugin-path /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator18.5.sdk -target arm64-apple-ios16.0-simulator -g -module-cache-path /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /Users/runner/Library/Developer/Xcode/DerivedData/Velo-bqluyzcgaxoeurfekzljsxpqxkzb/Index.noindex/DataStore -swift-version 5 -I /Users/runner/Library/Developer/Xcode/DerivedData/Velo-bqluyzcgaxoeurfekzljsxpqxkzb/Build/Products/Debug-iphonesimulator -I /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib -F /Users/runner/Library/Developer/Xcode/DerivedData/Velo-bqluyzcgaxoeurfekzljsxpqxkzb/Build/Products/Debug-iphonesimulator -F /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks -F /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator18.5.sdk/Developer/Library/Frameworks -parse-as-library -c -j3 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/runner/Library/Developer/Xcode/DerivedData/SDKStatCaches.noindex/iphonesimulator18.5-22F76-96ae0914227b19deccb34b33ba7b5dea.sdkstatcache -output-file-map /Users/runner/Library/Developer/Xcode/DerivedData/Velo-bqluyzcgaxoeurfekzljsxpqxkzb/Build/Intermediates.noindex/Velo.build/Debug-iphonesimulator/VeloUITests.build/Objects-normal/arm64/VeloUITests-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/Library/Developer/Xcode/DerivedData/Velo-bqluyzcgaxoeurfekzljsxpqxkzb/Build/Intermediates.noindex/Velo.build/Debug-iphonesimulator/VeloUITests.build/Objects-normal/arm64/VeloUITests.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/Velo-bqluyzcgaxoeurfekzljsxpqxkzb/Build/Intermediates.noindex/Velo.build/Debug-iphonesimulator/VeloUITests.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/Library/Developer/Xcode/DerivedData/Velo-bqluyzcgaxoeurfekzljsxpqxkzb/Build/Intermediates.noindex/Velo.build/Debug-iphonesimulator/VeloUITests.build/Objects-normal/arm64/VeloUITests_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/Library/Developer/Xcode/DerivedData/Velo-bqluyzcgaxoeurfekzljsxpqxkzb/Build/Intermediates.noindex/Velo.build/Debug-iphonesimulator/VeloUITests.build/VeloUITests-generated-files.hmap -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/Velo-bqluyzcgaxoeurfekzljsxpqxkzb/Build/Intermediates.noindex/Velo.build/Debug-iphonesimulator/VeloUITests.build/VeloUITests-own-target-headers.hmap -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/Velo-bqluyzcgaxoeurfekzljsxpqxkzb/Build/Intermediates.noindex/Velo.build/Debug-iphonesimulator/VeloUITests.build/VeloUITests-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/Library/Developer/Xcode/DerivedData/Velo-bqluyzcgaxoeurfekzljsxpqxkzb/Build/Intermediates.noindex/Velo.build/Debug-iphonesimulator/VeloUITests.build/VeloUITests-project-headers.hmap -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/Velo-bqluyzcgaxoeurfekzljsxpqxkzb/Build/Products/Debug-iphonesimulator/include -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/Velo-bqluyzcgaxoeurfekzljsxpqxkzb/Build/Intermediates.noindex/Velo.build/Debug-iphonesimulator/VeloUITests.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/Velo-bqluyzcgaxoeurfekzljsxpqxkzb/Build/Intermediates.noindex/Velo.build/Debug-iphonesimulator/VeloUITests.build/DerivedSources/arm64 -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/Velo-bqluyzcgaxoeurfekzljsxpqxkzb/Build/Intermediates.noindex/Velo.build/Debug-iphonesimulator/VeloUITests.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /Users/runner/Library/Developer/Xcode/DerivedData/Velo-bqluyzcgaxoeurfekzljsxpqxkzb/Build/Intermediates.noindex/Velo.build/Debug-iphonesimulator/VeloUITests.build/Objects-normal/arm64/VeloUITests-Swift.h -working-directory /Users/runner/work/velo/velo/ios -experimental-emit-module-separately -disable-cmo
+
+SwiftMergeGeneratedHeaders /Users/runner/Library/Developer/Xcode/DerivedData/Velo-bqluyzcgaxoeurfekzljsxpqxkzb/Build/Intermediates.noindex/Velo.build/Debug-iphonesimulator/VeloUITests.build/DerivedSources/VeloUITests-Swift.h /Users/runner/Library/Developer/Xcode/DerivedData/Velo-bqluyzcgaxoeurfekzljsxpqxkzb/Build/Intermediates.noindex/Velo.build/Debug-iphonesimulator/VeloUITests.build/Objects-normal/arm64/VeloUITests-Swift.h (in target 'VeloUITests' from project 'Velo')
+    cd /Users/runner/work/velo/velo/ios
+    builtin-swiftHeaderTool -arch arm64 /Users/runner/Library/Developer/Xcode/DerivedData/Velo-bqluyzcgaxoeurfekzljsxpqxkzb/Build/Intermediates.noindex/Velo.build/Debug-iphonesimulator/VeloUITests.build/Objects-normal/arm64/VeloUITests-Swift.h -o /Users/runner/Library/Developer/Xcode/DerivedData/Velo-bqluyzcgaxoeurfekzljsxpqxkzb/Build/Intermediates.noindex/Velo.build/Debug-iphonesimulator/VeloUITests.build/DerivedSources/VeloUITests-Swift.h
+
+Copy /Users/runner/Library/Developer/Xcode/DerivedData/Velo-bqluyzcgaxoeurfekzljsxpqxkzb/Build/Products/Debug-iphonesimulator/VeloUITests.swiftmodule/arm64-apple-ios-simulator.swiftmodule /Users/runner/Library/Developer/Xcode/DerivedData/Velo-bqluyzcgaxoeurfekzljsxpqxkzb/Build/Intermediates.noindex/Velo.build/Debug-iphonesimulator/VeloUITests.build/Objects-normal/arm64/VeloUITests.swiftmodule (in target 'VeloUITests' from project 'Velo')
+    cd /Users/runner/work/velo/velo/ios
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/Library/Developer/Xcode/DerivedData/Velo-bqluyzcgaxoeurfekzljsxpqxkzb/Build/Intermediates.noindex/Velo.build/Debug-iphonesimulator/VeloUITests.build/Objects-normal/arm64/VeloUITests.swiftmodule /Users/runner/Library/Developer/Xcode/DerivedData/Velo-bqluyzcgaxoeurfekzljsxpqxkzb/Build/Products/Debug-iphonesimulator/VeloUITests.swiftmodule/arm64-apple-ios-simulator.swiftmodule
+
+Copy /Users/runner/Library/Developer/Xcode/DerivedData/Velo-bqluyzcgaxoeurfekzljsxpqxkzb/Build/Products/Debug-iphonesimulator/VeloUITests.swiftmodule/arm64-apple-ios-simulator.swiftdoc /Users/runner/Library/Developer/Xcode/DerivedData/Velo-bqluyzcgaxoeurfekzljsxpqxkzb/Build/Intermediates.noindex/Velo.build/Debug-iphonesimulator/VeloUITests.build/Objects-normal/arm64/VeloUITests.swiftdoc (in target 'VeloUITests' from project 'Velo')
+    cd /Users/runner/work/velo/velo/ios
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/Library/Developer/Xcode/DerivedData/Velo-bqluyzcgaxoeurfekzljsxpqxkzb/Build/Intermediates.noindex/Velo.build/Debug-iphonesimulator/VeloUITests.build/Objects-normal/arm64/VeloUITests.swiftdoc /Users/runner/Library/Developer/Xcode/DerivedData/Velo-bqluyzcgaxoeurfekzljsxpqxkzb/Build/Products/Debug-iphonesimulator/VeloUITests.swiftmodule/arm64-apple-ios-simulator.swiftdoc
+
+Copy /Users/runner/Library/Developer/Xcode/DerivedData/Velo-bqluyzcgaxoeurfekzljsxpqxkzb/Build/Products/Debug-iphonesimulator/VeloUITests.swiftmodule/arm64-apple-ios-simulator.abi.json /Users/runner/Library/Developer/Xcode/DerivedData/Velo-bqluyzcgaxoeurfekzljsxpqxkzb/Build/Intermediates.noindex/Velo.build/Debug-iphonesimulator/VeloUITests.build/Objects-normal/arm64/VeloUITests.abi.json (in target 'VeloUITests' from project 'Velo')
+    cd /Users/runner/work/velo/velo/ios
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/Library/Developer/Xcode/DerivedData/Velo-bqluyzcgaxoeurfekzljsxpqxkzb/Build/Intermediates.noindex/Velo.build/Debug-iphonesimulator/VeloUITests.build/Objects-normal/arm64/VeloUITests.abi.json /Users/runner/Library/Developer/Xcode/DerivedData/Velo-bqluyzcgaxoeurfekzljsxpqxkzb/Build/Products/Debug-iphonesimulator/VeloUITests.swiftmodule/arm64-apple-ios-simulator.abi.json
+
+Copy /Users/runner/Library/Developer/Xcode/DerivedData/Velo-bqluyzcgaxoeurfekzljsxpqxkzb/Build/Products/Debug-iphonesimulator/VeloUITests.swiftmodule/Project/arm64-apple-ios-simulator.swiftsourceinfo /Users/runner/Library/Developer/Xcode/DerivedData/Velo-bqluyzcgaxoeurfekzljsxpqxkzb/Build/Intermediates.noindex/Velo.build/Debug-iphonesimulator/VeloUITests.build/Objects-normal/arm64/VeloUITests.swiftsourceinfo (in target 'VeloUITests' from project 'Velo')
+    cd /Users/runner/work/velo/velo/ios
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/Library/Developer/Xcode/DerivedData/Velo-bqluyzcgaxoeurfekzljsxpqxkzb/Build/Intermediates.noindex/Velo.build/Debug-iphonesimulator/VeloUITests.build/Objects-normal/arm64/VeloUITests.swiftsourceinfo /Users/runner/Library/Developer/Xcode/DerivedData/Velo-bqluyzcgaxoeurfekzljsxpqxkzb/Build/Products/Debug-iphonesimulator/VeloUITests.swiftmodule/Project/arm64-apple-ios-simulator.swiftsourceinfo
+
+SwiftDriverJobDiscovery normal arm64 Compiling RideTests.swift (in target 'VeloUITests' from project 'Velo')
+
+SwiftDriver\ Compilation VeloUITests normal arm64 com.apple.xcode.tools.swift.compiler (in target 'VeloUITests' from project 'Velo')
+    cd /Users/runner/work/velo/velo/ios
+    builtin-Swift-Compilation -- /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name VeloUITests -Onone -enforce-exclusivity\=checked @/Users/runner/Library/Developer/Xcode/DerivedData/Velo-bqluyzcgaxoeurfekzljsxpqxkzb/Build/Intermediates.noindex/Velo.build/Debug-iphonesimulator/VeloUITests.build/Objects-normal/arm64/VeloUITests.SwiftFileList -DDEBUG -module-alias Testing\=_Testing_Unavailable -plugin-path /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator18.5.sdk -target arm64-apple-ios16.0-simulator -g -module-cache-path /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /Users/runner/Library/Developer/Xcode/DerivedData/Velo-bqluyzcgaxoeurfekzljsxpqxkzb/Index.noindex/DataStore -swift-version 5 -I /Users/runner/Library/Developer/Xcode/DerivedData/Velo-bqluyzcgaxoeurfekzljsxpqxkzb/Build/Products/Debug-iphonesimulator -I /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib -F /Users/runner/Library/Developer/Xcode/DerivedData/Velo-bqluyzcgaxoeurfekzljsxpqxkzb/Build/Products/Debug-iphonesimulator -F /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks -F /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator18.5.sdk/Developer/Library/Frameworks -parse-as-library -c -j3 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/runner/Library/Developer/Xcode/DerivedData/SDKStatCaches.noindex/iphonesimulator18.5-22F76-96ae0914227b19deccb34b33ba7b5dea.sdkstatcache -output-file-map /Users/runner/Library/Developer/Xcode/DerivedData/Velo-bqluyzcgaxoeurfekzljsxpqxkzb/Build/Intermediates.noindex/Velo.build/Debug-iphonesimulator/VeloUITests.build/Objects-normal/arm64/VeloUITests-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/Library/Developer/Xcode/DerivedData/Velo-bqluyzcgaxoeurfekzljsxpqxkzb/Build/Intermediates.noindex/Velo.build/Debug-iphonesimulator/VeloUITests.build/Objects-normal/arm64/VeloUITests.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/Velo-bqluyzcgaxoeurfekzljsxpqxkzb/Build/Intermediates.noindex/Velo.build/Debug-iphonesimulator/VeloUITests.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/Library/Developer/Xcode/DerivedData/Velo-bqluyzcgaxoeurfekzljsxpqxkzb/Build/Intermediates.noindex/Velo.build/Debug-iphonesimulator/VeloUITests.build/Objects-normal/arm64/VeloUITests_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/Library/Developer/Xcode/DerivedData/Velo-bqluyzcgaxoeurfekzljsxpqxkzb/Build/Intermediates.noindex/Velo.build/Debug-iphonesimulator/VeloUITests.build/VeloUITests-generated-files.hmap -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/Velo-bqluyzcgaxoeurfekzljsxpqxkzb/Build/Intermediates.noindex/Velo.build/Debug-iphonesimulator/VeloUITests.build/VeloUITests-own-target-headers.hmap -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/Velo-bqluyzcgaxoeurfekzljsxpqxkzb/Build/Intermediates.noindex/Velo.build/Debug-iphonesimulator/VeloUITests.build/VeloUITests-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/Library/Developer/Xcode/DerivedData/Velo-bqluyzcgaxoeurfekzljsxpqxkzb/Build/Intermediates.noindex/Velo.build/Debug-iphonesimulator/VeloUITests.build/VeloUITests-project-headers.hmap -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/Velo-bqluyzcgaxoeurfekzljsxpqxkzb/Build/Products/Debug-iphonesimulator/include -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/Velo-bqluyzcgaxoeurfekzljsxpqxkzb/Build/Intermediates.noindex/Velo.build/Debug-iphonesimulator/VeloUITests.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/Velo-bqluyzcgaxoeurfekzljsxpqxkzb/Build/Intermediates.noindex/Velo.build/Debug-iphonesimulator/VeloUITests.build/DerivedSources/arm64 -Xcc -I/Users/runner/Library/Developer/Xcode/DerivedData/Velo-bqluyzcgaxoeurfekzljsxpqxkzb/Build/Intermediates.noindex/Velo.build/Debug-iphonesimulator/VeloUITests.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /Users/runner/Library/Developer/Xcode/DerivedData/Velo-bqluyzcgaxoeurfekzljsxpqxkzb/Build/Intermediates.noindex/Velo.build/Debug-iphonesimulator/VeloUITests.build/Objects-normal/arm64/VeloUITests-Swift.h -working-directory /Users/runner/work/velo/velo/ios -experimental-emit-module-separately -disable-cmo
+
+Ld /Users/runner/Library/Developer/Xcode/DerivedData/Velo-bqluyzcgaxoeurfekzljsxpqxkzb/Build/Products/Debug-iphonesimulator/VeloUITests-Runner.app/PlugIns/VeloUITests.xctest/VeloUITests normal (in target 'VeloUITests' from project 'Velo')
+    cd /Users/runner/work/velo/velo/ios
+    /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target arm64-apple-ios16.0-simulator -bundle -isysroot /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator18.5.sdk -O0 -L/Users/runner/Library/Developer/Xcode/DerivedData/Velo-bqluyzcgaxoeurfekzljsxpqxkzb/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -L/Users/runner/Library/Developer/Xcode/DerivedData/Velo-bqluyzcgaxoeurfekzljsxpqxkzb/Build/Products/Debug-iphonesimulator -L/Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib -F/Users/runner/Library/Developer/Xcode/DerivedData/Velo-bqluyzcgaxoeurfekzljsxpqxkzb/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -F/Users/runner/Library/Developer/Xcode/DerivedData/Velo-bqluyzcgaxoeurfekzljsxpqxkzb/Build/Products/Debug-iphonesimulator -iframework /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks -iframework /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator18.5.sdk/Developer/Library/Frameworks -filelist /Users/runner/Library/Developer/Xcode/DerivedData/Velo-bqluyzcgaxoeurfekzljsxpqxkzb/Build/Intermediates.noindex/Velo.build/Debug-iphonesimulator/VeloUITests.build/Objects-normal/arm64/VeloUITests.LinkFileList -Xlinker -rpath -Xlinker @loader_path/Frameworks -Xlinker -rpath -Xlinker @executable_path/Frameworks -dead_strip -Xlinker -object_path_lto -Xlinker /Users/runner/Library/Developer/Xcode/DerivedData/Velo-bqluyzcgaxoeurfekzljsxpqxkzb/Build/Intermediates.noindex/Velo.build/Debug-iphonesimulator/VeloUITests.build/Objects-normal/arm64/VeloUITests_lto.o -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -Xlinker -dependency_info -Xlinker /Users/runner/Library/Developer/Xcode/DerivedData/Velo-bqluyzcgaxoeurfekzljsxpqxkzb/Build/Intermediates.noindex/Velo.build/Debug-iphonesimulator/VeloUITests.build/Objects-normal/arm64/VeloUITests_dependency_info.dat -fobjc-link-runtime -L/Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphonesimulator -L/usr/lib/swift -Xlinker -add_ast_path -Xlinker /Users/runner/Library/Developer/Xcode/DerivedData/Velo-bqluyzcgaxoeurfekzljsxpqxkzb/Build/Intermediates.noindex/Velo.build/Debug-iphonesimulator/VeloUITests.build/Objects-normal/arm64/VeloUITests.swiftmodule -framework XCTest -lXCTestSwiftSupport -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __entitlements -Xlinker /Users/runner/Library/Developer/Xcode/DerivedData/Velo-bqluyzcgaxoeurfekzljsxpqxkzb/Build/Intermediates.noindex/Velo.build/Debug-iphonesimulator/VeloUITests.build/VeloUITests.xctest-Simulated.xcent -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __ents_der -Xlinker /Users/runner/Library/Developer/Xcode/DerivedData/Velo-bqluyzcgaxoeurfekzljsxpqxkzb/Build/Intermediates.noindex/Velo.build/Debug-iphonesimulator/VeloUITests.build/VeloUITests.xctest-Simulated.xcent.der -Xlinker -no_adhoc_codesign -o /Users/runner/Library/Developer/Xcode/DerivedData/Velo-bqluyzcgaxoeurfekzljsxpqxkzb/Build/Products/Debug-iphonesimulator/VeloUITests-Runner.app/PlugIns/VeloUITests.xctest/VeloUITests
+
+CopySwiftLibs /Users/runner/Library/Developer/Xcode/DerivedData/Velo-bqluyzcgaxoeurfekzljsxpqxkzb/Build/Products/Debug-iphonesimulator/VeloUITests-Runner.app/PlugIns/VeloUITests.xctest (in target 'VeloUITests' from project 'Velo')
+    cd /Users/runner/work/velo/velo/ios
+    builtin-swiftStdLibTool --copy --verbose --sign - --scan-executable /Users/runner/Library/Developer/Xcode/DerivedData/Velo-bqluyzcgaxoeurfekzljsxpqxkzb/Build/Products/Debug-iphonesimulator/VeloUITests-Runner.app/PlugIns/VeloUITests.xctest/VeloUITests --scan-folder /Users/runner/Library/Developer/Xcode/DerivedData/Velo-bqluyzcgaxoeurfekzljsxpqxkzb/Build/Products/Debug-iphonesimulator/VeloUITests-Runner.app/PlugIns/VeloUITests.xctest/Frameworks --scan-folder /Users/runner/Library/Developer/Xcode/DerivedData/Velo-bqluyzcgaxoeurfekzljsxpqxkzb/Build/Products/Debug-iphonesimulator/VeloUITests-Runner.app/PlugIns/VeloUITests.xctest/PlugIns --scan-folder /Users/runner/Library/Developer/Xcode/DerivedData/Velo-bqluyzcgaxoeurfekzljsxpqxkzb/Build/Products/Debug-iphonesimulator/VeloUITests-Runner.app/PlugIns/VeloUITests.xctest/SystemExtensions --scan-folder /Users/runner/Library/Developer/Xcode/DerivedData/Velo-bqluyzcgaxoeurfekzljsxpqxkzb/Build/Products/Debug-iphonesimulator/VeloUITests-Runner.app/PlugIns/VeloUITests.xctest/Extensions --platform iphonesimulator --toolchain /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain --destination /Users/runner/Library/Developer/Xcode/DerivedData/Velo-bqluyzcgaxoeurfekzljsxpqxkzb/Build/Products/Debug-iphonesimulator/VeloUITests-Runner.app/PlugIns/VeloUITests.xctest/Frameworks --strip-bitcode --scan-executable /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libXCTestSwiftSupport.dylib --strip-bitcode-tool /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/bitcode_strip --emit-dependency-info /Users/runner/Library/Developer/Xcode/DerivedData/Velo-bqluyzcgaxoeurfekzljsxpqxkzb/Build/Intermediates.noindex/Velo.build/Debug-iphonesimulator/VeloUITests.build/SwiftStdLibToolInputDependencies.dep --filter-for-swift-os
+
+ExtractAppIntentsMetadata (in target 'VeloUITests' from project 'Velo')
+    cd /Users/runner/work/velo/velo/ios
+    /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsmetadataprocessor --toolchain-dir /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain --module-name VeloUITests --sdk-root /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator18.5.sdk --xcode-version 16F6 --platform-family iOS --deployment-target 16.0 --bundle-identifier io.github.awelusl20.velo.uitests --output /Users/runner/Library/Developer/Xcode/DerivedData/Velo-bqluyzcgaxoeurfekzljsxpqxkzb/Build/Products/Debug-iphonesimulator/VeloUITests-Runner.app/PlugIns/VeloUITests.xctest --target-triple arm64-apple-ios16.0-simulator --binary-file /Users/runner/Library/Developer/Xcode/DerivedData/Velo-bqluyzcgaxoeurfekzljsxpqxkzb/Build/Products/Debug-iphonesimulator/VeloUITests-Runner.app/PlugIns/VeloUITests.xctest/VeloUITests --dependency-file /Users/runner/Library/Developer/Xcode/DerivedData/Velo-bqluyzcgaxoeurfekzljsxpqxkzb/Build/Intermediates.noindex/Velo.build/Debug-iphonesimulator/VeloUITests.build/Objects-normal/arm64/VeloUITests_dependency_info.dat --stringsdata-file /Users/runner/Library/Developer/Xcode/DerivedData/Velo-bqluyzcgaxoeurfekzljsxpqxkzb/Build/Intermediates.noindex/Velo.build/Debug-iphonesimulator/VeloUITests.build/Objects-normal/arm64/ExtractedAppShortcutsMetadata.stringsdata --source-file-list /Users/runner/Library/Developer/Xcode/DerivedData/Velo-bqluyzcgaxoeurfekzljsxpqxkzb/Build/Intermediates.noindex/Velo.build/Debug-iphonesimulator/VeloUITests.build/Objects-normal/arm64/VeloUITests.SwiftFileList --metadata-file-list /Users/runner/Library/Developer/Xcode/DerivedData/Velo-bqluyzcgaxoeurfekzljsxpqxkzb/Build/Intermediates.noindex/Velo.build/Debug-iphonesimulator/VeloUITests.build/VeloUITests.DependencyMetadataFileList --static-metadata-file-list /Users/runner/Library/Developer/Xcode/DerivedData/Velo-bqluyzcgaxoeurfekzljsxpqxkzb/Build/Intermediates.noindex/Velo.build/Debug-iphonesimulator/VeloUITests.build/VeloUITests.DependencyStaticMetadataFileList --swift-const-vals-list /Users/runner/Library/Developer/Xcode/DerivedData/Velo-bqluyzcgaxoeurfekzljsxpqxkzb/Build/Intermediates.noindex/Velo.build/Debug-iphonesimulator/VeloUITests.build/Objects-normal/arm64/VeloUITests.SwiftConstValuesFileList --compile-time-extraction --deployment-aware-processing --validate-assistant-intents --no-app-shortcuts-localization
+2026-12-17 22:13:55.439 appintentsmetadataprocessor[2459:10611] Starting appintentsmetadataprocessor export
+2026-12-17 22:13:55.441 appintentsmetadataprocessor[2459:10611] warning: Metadata extraction skipped. No AppIntents.framework dependency found.
+
+AppIntentsSSUTraining (in target 'VeloUITests' from project 'Velo')
+    cd /Users/runner/work/velo/velo/ios
+    /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsnltrainingprocessor --infoplist-path /Users/runner/Library/Developer/Xcode/DerivedData/Velo-bqluyzcgaxoeurfekzljsxpqxkzb/Build/Products/Debug-iphonesimulator/VeloUITests-Runner.app/PlugIns/VeloUITests.xctest/Info.plist --temp-dir-path /Users/runner/Library/Developer/Xcode/DerivedData/Velo-bqluyzcgaxoeurfekzljsxpqxkzb/Build/Intermediates.noindex/Velo.build/Debug-iphonesimulator/VeloUITests.build/ssu --bundle-id io.github.awelusl20.velo.uitests --product-path /Users/runner/Library/Developer/Xcode/DerivedData/Velo-bqluyzcgaxoeurfekzljsxpqxkzb/Build/Products/Debug-iphonesimulator/VeloUITests-Runner.app/PlugIns/VeloUITests.xctest --extracted-metadata-path /Users/runner/Library/Developer/Xcode/DerivedData/Velo-bqluyzcgaxoeurfekzljsxpqxkzb/Build/Products/Debug-iphonesimulator/VeloUITests-Runner.app/PlugIns/VeloUITests.xctest/Metadata.appintents --metadata-file-list /Users/runner/Library/Developer/Xcode/DerivedData/Velo-bqluyzcgaxoeurfekzljsxpqxkzb/Build/Intermediates.noindex/Velo.build/Debug-iphonesimulator/VeloUITests.build/VeloUITests.DependencyMetadataFileList --archive-ssu-assets
+2026-12-17 22:13:55.465 appintentsnltrainingprocessor[2460:10612] Parsing options for appintentsnltrainingprocessor
+2026-12-17 22:13:55.466 appintentsnltrainingprocessor[2460:10612] No AppShortcuts found - Skipping.
+
+MkDir /Users/runner/Library/Developer/Xcode/DerivedData/Velo-bqluyzcgaxoeurfekzljsxpqxkzb/Build/Products/Debug-iphonesimulator/VeloUITests-Runner.app (in target 'VeloUITests' from project 'Velo')
+    cd /Users/runner/work/velo/velo/ios
+    /bin/mkdir -p /Users/runner/Library/Developer/Xcode/DerivedData/Velo-bqluyzcgaxoeurfekzljsxpqxkzb/Build/Products/Debug-iphonesimulator/VeloUITests-Runner.app
+
+Copy /Users/runner/Library/Developer/Xcode/DerivedData/Velo-bqluyzcgaxoeurfekzljsxpqxkzb/Build/Products/Debug-iphonesimulator/VeloUITests-Runner.app/PkgInfo /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Xcode/Agents/XCTRunner.app/PkgInfo (in target 'VeloUITests' from project 'Velo')
+    cd /Users/runner/work/velo/velo/ios
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Xcode/Agents/XCTRunner.app/PkgInfo /Users/runner/Library/Developer/Xcode/DerivedData/Velo-bqluyzcgaxoeurfekzljsxpqxkzb/Build/Products/Debug-iphonesimulator/VeloUITests-Runner.app
+
+CopyAndPreserveArchs /Users/runner/Library/Developer/Xcode/DerivedData/Velo-bqluyzcgaxoeurfekzljsxpqxkzb/Build/Products/Debug-iphonesimulator/VeloUITests-Runner.app/VeloUITests-Runner (in target 'VeloUITests' from project 'Velo')
+    cd /Users/runner/work/velo/velo/ios
+    /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/lipo /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Xcode/Agents/XCTRunner.app/XCTRunner -output /Users/runner/Library/Developer/Xcode/DerivedData/Velo-bqluyzcgaxoeurfekzljsxpqxkzb/Build/Products/Debug-iphonesimulator/VeloUITests-Runner.app/VeloUITests-Runner -extract arm64
+
+CopyPlistFile /Users/runner/Library/Developer/Xcode/DerivedData/Velo-bqluyzcgaxoeurfekzljsxpqxkzb/Build/Products/Debug-iphonesimulator/VeloUITests-Runner.app/Info.plist /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Xcode/Agents/XCTRunner.app/Info.plist (in target 'VeloUITests' from project 'Velo')
+    cd /Users/runner/work/velo/velo/ios
+    builtin-copyPlist --validate --convert xml1 --macro-expansion WRAPPEDPRODUCTNAME VeloUITests-Runner --macro-expansion WRAPPEDPRODUCTBUNDLEIDENTIFIER io.github.awelusl20.velo.uitests.xctrunner --macro-expansion TESTPRODUCTNAME VeloUITests --macro-expansion TESTPRODUCTBUNDLEIDENTIFIER io.github.awelusl20.velo.uitests --copy-value UIDeviceFamily /Users/runner/Library/Developer/Xcode/DerivedData/Velo-bqluyzcgaxoeurfekzljsxpqxkzb/Build/Products/Debug-iphonesimulator/VeloUITests-Runner.app/PlugIns/VeloUITests.xctest/Info.plist --outdir /Users/runner/Library/Developer/Xcode/DerivedData/Velo-bqluyzcgaxoeurfekzljsxpqxkzb/Build/Products/Debug-iphonesimulator/VeloUITests-Runner.app -- /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Xcode/Agents/XCTRunner.app/Info.plist
+
+Copy /Users/runner/Library/Developer/Xcode/DerivedData/Velo-bqluyzcgaxoeurfekzljsxpqxkzb/Build/Products/Debug-iphonesimulator/VeloUITests-Runner.app/Frameworks/libXCTestSwiftSupport.dylib /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libXCTestSwiftSupport.dylib (in target 'VeloUITests' from project 'Velo')
+    cd /Users/runner/work/velo/velo/ios
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -exclude Headers -exclude PrivateHeaders -exclude Modules -exclude \*.tbd -resolve-src-symlinks /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libXCTestSwiftSupport.dylib /Users/runner/Library/Developer/Xcode/DerivedData/Velo-bqluyzcgaxoeurfekzljsxpqxkzb/Build/Products/Debug-iphonesimulator/VeloUITests-Runner.app/Frameworks
+
+Copy /Users/runner/Library/Developer/Xcode/DerivedData/Velo-bqluyzcgaxoeurfekzljsxpqxkzb/Build/Products/Debug-iphonesimulator/VeloUITests-Runner.app/Frameworks/XCUnit.framework /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/PrivateFrameworks/XCUnit.framework (in target 'VeloUITests' from project 'Velo')
+    cd /Users/runner/work/velo/velo/ios
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -exclude Headers -exclude PrivateHeaders -exclude Modules -exclude \*.tbd -resolve-src-symlinks /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/PrivateFrameworks/XCUnit.framework /Users/runner/Library/Developer/Xcode/DerivedData/Velo-bqluyzcgaxoeurfekzljsxpqxkzb/Build/Products/Debug-iphonesimulator/VeloUITests-Runner.app/Frameworks
+
+Copy /Users/runner/Library/Developer/Xcode/DerivedData/Velo-bqluyzcgaxoeurfekzljsxpqxkzb/Build/Products/Debug-iphonesimulator/VeloUITests-Runner.app/Frameworks/XCUIAutomation.framework /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks/XCUIAutomation.framework (in target 'VeloUITests' from project 'Velo')
+    cd /Users/runner/work/velo/velo/ios
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -exclude Headers -exclude PrivateHeaders -exclude Modules -exclude \*.tbd -resolve-src-symlinks /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks/XCUIAutomation.framework /Users/runner/Library/Developer/Xcode/DerivedData/Velo-bqluyzcgaxoeurfekzljsxpqxkzb/Build/Products/Debug-iphonesimulator/VeloUITests-Runner.app/Frameworks
+
+Copy /Users/runner/Library/Developer/Xcode/DerivedData/Velo-bqluyzcgaxoeurfekzljsxpqxkzb/Build/Products/Debug-iphonesimulator/VeloUITests-Runner.app/Frameworks/XCTestSupport.framework /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/PrivateFrameworks/XCTestSupport.framework (in target 'VeloUITests' from project 'Velo')
+    cd /Users/runner/work/velo/velo/ios
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -exclude Headers -exclude PrivateHeaders -exclude Modules -exclude \*.tbd -resolve-src-symlinks /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/PrivateFrameworks/XCTestSupport.framework /Users/runner/Library/Developer/Xcode/DerivedData/Velo-bqluyzcgaxoeurfekzljsxpqxkzb/Build/Products/Debug-iphonesimulator/VeloUITests-Runner.app/Frameworks
+
+Copy /Users/runner/Library/Developer/Xcode/DerivedData/Velo-bqluyzcgaxoeurfekzljsxpqxkzb/Build/Products/Debug-iphonesimulator/VeloUITests-Runner.app/Frameworks/XCTestCore.framework /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/PrivateFrameworks/XCTestCore.framework (in target 'VeloUITests' from project 'Velo')
+    cd /Users/runner/work/velo/velo/ios
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -exclude Headers -exclude PrivateHeaders -exclude Modules -exclude \*.tbd -resolve-src-symlinks /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/PrivateFrameworks/XCTestCore.framework /Users/runner/Library/Developer/Xcode/DerivedData/Velo-bqluyzcgaxoeurfekzljsxpqxkzb/Build/Products/Debug-iphonesimulator/VeloUITests-Runner.app/Frameworks
+
+Copy /Users/runner/Library/Developer/Xcode/DerivedData/Velo-bqluyzcgaxoeurfekzljsxpqxkzb/Build/Products/Debug-iphonesimulator/VeloUITests-Runner.app/Frameworks/XCTest.framework /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks/XCTest.framework (in target 'VeloUITests' from project 'Velo')
+    cd /Users/runner/work/velo/velo/ios
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -exclude Headers -exclude PrivateHeaders -exclude Modules -exclude \*.tbd -resolve-src-symlinks /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks/XCTest.framework /Users/runner/Library/Developer/Xcode/DerivedData/Velo-bqluyzcgaxoeurfekzljsxpqxkzb/Build/Products/Debug-iphonesimulator/VeloUITests-Runner.app/Frameworks
+
+Copy /Users/runner/Library/Developer/Xcode/DerivedData/Velo-bqluyzcgaxoeurfekzljsxpqxkzb/Build/Products/Debug-iphonesimulator/VeloUITests-Runner.app/Frameworks/XCTAutomationSupport.framework /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/PrivateFrameworks/XCTAutomationSupport.framework (in target 'VeloUITests' from project 'Velo')
+    cd /Users/runner/work/velo/velo/ios
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -exclude Headers -exclude PrivateHeaders -exclude Modules -exclude \*.tbd -resolve-src-symlinks /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/PrivateFrameworks/XCTAutomationSupport.framework /Users/runner/Library/Developer/Xcode/DerivedData/Velo-bqluyzcgaxoeurfekzljsxpqxkzb/Build/Products/Debug-iphonesimulator/VeloUITests-Runner.app/Frameworks
+
+Copy /Users/runner/Library/Developer/Xcode/DerivedData/Velo-bqluyzcgaxoeurfekzljsxpqxkzb/Build/Products/Debug-iphonesimulator/VeloUITests-Runner.app/Frameworks/Testing.framework /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks/Testing.framework (in target 'VeloUITests' from project 'Velo')
+    cd /Users/runner/work/velo/velo/ios
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -exclude Headers -exclude PrivateHeaders -exclude Modules -exclude \*.tbd -resolve-src-symlinks /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks/Testing.framework /Users/runner/Library/Developer/Xcode/DerivedData/Velo-bqluyzcgaxoeurfekzljsxpqxkzb/Build/Products/Debug-iphonesimulator/VeloUITests-Runner.app/Frameworks
+
+CodeSign /Users/runner/Library/Developer/Xcode/DerivedData/Velo-bqluyzcgaxoeurfekzljsxpqxkzb/Build/Products/Debug-iphonesimulator/VeloUITests-Runner.app/PlugIns/VeloUITests.xctest (in target 'VeloUITests' from project 'Velo')
+    cd /Users/runner/work/velo/velo/ios
+    
+    Signing Identity:     "Sign to Run Locally"
+    
+    /usr/bin/codesign --force --sign - --timestamp\=none --generate-entitlement-der /Users/runner/Library/Developer/Xcode/DerivedData/Velo-bqluyzcgaxoeurfekzljsxpqxkzb/Build/Products/Debug-iphonesimulator/VeloUITests-Runner.app/PlugIns/VeloUITests.xctest
+
+CodeSign /Users/runner/Library/Developer/Xcode/DerivedData/Velo-bqluyzcgaxoeurfekzljsxpqxkzb/Build/Products/Debug-iphonesimulator/VeloUITests-Runner.app (in target 'VeloUITests' from project 'Velo')
+    cd /Users/runner/work/velo/velo/ios
+    
+    Signing Identity:     "Sign to Run Locally"
+    
+    /usr/bin/codesign --force --sign - --timestamp\=none --generate-entitlement-der /Users/runner/Library/Developer/Xcode/DerivedData/Velo-bqluyzcgaxoeurfekzljsxpqxkzb/Build/Products/Debug-iphonesimulator/VeloUITests-Runner.app
+/Users/runner/Library/Developer/Xcode/DerivedData/Velo-bqluyzcgaxoeurfekzljsxpqxkzb/Build/Products/Debug-iphonesimulator/VeloUITests-Runner.app: replacing existing signature
+
+RegisterExecutionPolicyException /Users/runner/Library/Developer/Xcode/DerivedData/Velo-bqluyzcgaxoeurfekzljsxpqxkzb/Build/Products/Debug-iphonesimulator/VeloUITests-Runner.app/PlugIns/VeloUITests.xctest (in target 'VeloUITests' from project 'Velo')
+    cd /Users/runner/work/velo/velo/ios
+    builtin-RegisterExecutionPolicyException /Users/runner/Library/Developer/Xcode/DerivedData/Velo-bqluyzcgaxoeurfekzljsxpqxkzb/Build/Products/Debug-iphonesimulator/VeloUITests-Runner.app/PlugIns/VeloUITests.xctest
+
+Touch /Users/runner/Library/Developer/Xcode/DerivedData/Velo-bqluyzcgaxoeurfekzljsxpqxkzb/Build/Products/Debug-iphonesimulator/VeloUITests-Runner.app/PlugIns/VeloUITests.xctest (in target 'VeloUITests' from project 'Velo')
+    cd /Users/runner/work/velo/velo/ios
+    /usr/bin/touch -c /Users/runner/Library/Developer/Xcode/DerivedData/Velo-bqluyzcgaxoeurfekzljsxpqxkzb/Build/Products/Debug-iphonesimulator/VeloUITests-Runner.app/PlugIns/VeloUITests.xctest
+
+2026-12-17 22:17:22.983756+0000 VeloUITests-Runner[3974:16950] [UIKit App Config] `UIScene` lifecycle will soon be required. Failure to adopt will result in an assert in the future.
+2026-12-17 22:17:23.007755+0000 VeloUITests-Runner[3974:16950] [Default] Running tests...
+    t =      nans Interface orientation changed to Portrait
+Test Suite 'All tests' started at 2026-12-17 22:17:45.635.
+Test Suite 'VeloUITests.xctest' started at 2026-12-17 22:17:45.638.
+Test Suite 'RideTests' started at 2026-12-17 22:17:45.639.
+Test Case '-[VeloUITests.RideTests testRideAndSaveToHealth]' started.
+    t =     0.00s Start Test at 2026-12-17 22:17:45.640
+    t =     1.58s Set Up
+    t =     1.58s     Open io.github.awelusl20.velo
+    t =     1.59s         Launch io.github.awelusl20.velo
+    t =    27.08s             Setting up automation session
+    t =    27.80s             Wait for io.github.awelusl20.velo to idle
+    t =    28.89s Waiting 20.0s for Any (First Match) to exist
+    t =    30.00s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    30.10s         Checking existence of `Any (First Match)`
+    t =    31.72s         Capturing element debug description
+    t =    31.91s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    31.91s         Checking existence of `Any (First Match)`
+    t =    33.16s         Capturing element debug description
+    t =    33.99s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    33.99s         Checking existence of `Any (First Match)`
+    t =    34.94s         Capturing element debug description
+    t =    35.97s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    35.97s         Checking existence of `Any (First Match)`
+    t =    37.68s         Capturing element debug description
+    t =    37.90s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    37.90s         Checking existence of `Any (First Match)`
+    t =    38.85s         Capturing element debug description
+    t =    38.92s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    38.92s         Checking existence of `Any (First Match)`
+    t =    39.10s         Capturing element debug description
+    t =    39.93s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    39.94s         Checking existence of `Any (First Match)`
+    t =    40.73s Find the Target Application 'io.github.awelusl20.velo'
+    t =    42.81s Added attachment named '1-ready'
+    t =    42.83s Tap "Connect" Button
+    t =    42.83s     Wait for io.github.awelusl20.velo to idle
+    t =    42.85s     Find the "Connect" Button
+    t =    43.66s     Check for interrupting elements affecting "Connect" Button
+    t =    44.04s     Synthesize event
+    t =    44.60s     Wait for io.github.awelusl20.velo to idle
+    t =    45.08s Waiting 10.0s for "Test bike" Button to exist
+    t =    46.12s     Checking `Expect predicate `existsNoRetry == 1` for object "Test bike" Button`
+    t =    46.13s         Checking existence of `"Test bike" Button`
+    t =    46.99s Tap "Test bike" Button
+    t =    46.99s     Wait for io.github.awelusl20.velo to idle
+    t =    47.06s     Find the "Test bike" Button
+    t =    47.83s     Check for interrupting elements affecting "Test bike" Button
+    t =    48.84s     Synthesize event
+    t =    49.37s     Wait for io.github.awelusl20.velo to idle
+    t =    49.37s Waiting 20.0s for Any (First Match) to exist
+    t =    50.43s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    50.44s         Checking existence of `Any (First Match)`
+    t =    50.67s         Capturing element debug description
+    t =    51.41s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    51.41s         Checking existence of `Any (First Match)`
+    t =    51.60s         Capturing element debug description
+    t =    52.38s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    52.38s         Checking existence of `Any (First Match)`
+    t =    77.62s Find the Target Application 'io.github.awelusl20.velo'
+    t =    79.02s Added attachment named '2-riding'
+    t =    79.02s Tap "Finish and save" Button
+    t =    79.02s     Wait for io.github.awelusl20.velo to idle
+    t =    79.03s     Find the "Finish and save" Button
+    t =    79.57s     Check for interrupting elements affecting "Finish and save" Button
+    t =    79.82s     Synthesize event
+    t =    80.23s     Wait for io.github.awelusl20.velo to idle
+    t =    80.25s Checking existence of `Any (First Match)`
+    t =    83.21s Checking existence of `"Turn On All" StaticText`
+    t =    84.96s Checking existence of `Any (First Match)`
+    t =    86.50s Checking existence of `"Turn On All" StaticText`
+    t =    89.07s Find the Target Application 'io.github.awelusl20.velo'
+    t =    91.51s Added attachment named '3-health-permission'
+    t =    91.52s Tap "Turn On All" StaticText
+    t =    91.52s     Wait for io.github.awelusl20.velo to idle
+    t =    91.53s     Find the "Turn On All" StaticText
+    t =    91.89s     Check for interrupting elements affecting "Turn On All" StaticText
+    t =    92.05s     Synthesize event
+    t =    92.41s     Wait for io.github.awelusl20.velo to idle
+    t =    92.42s Waiting 10.0s for "Allow" Button to exist
+    t =    93.46s     Checking `Expect predicate `existsNoRetry == 1` for object "Allow" Button`
+    t =    93.46s         Checking existence of `"Allow" Button`
+    t =    94.05s Tap "Allow" Button
+    t =    94.05s     Wait for io.github.awelusl20.velo to idle
+    t =    94.05s     Find the "Allow" Button
+    t =    94.56s     Check for interrupting elements affecting "UIA.Health.Allow.Button" Button
+    t =    94.79s     Synthesize event
+    t =    95.30s     Wait for io.github.awelusl20.velo to idle
+    t =    96.62s Checking existence of `Any (First Match)`
+    t =    97.02s Waiting 5.0s for Any (First Match) to exist
+    t =    98.03s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    98.04s         Checking existence of `Any (First Match)`
+    t =   100.37s Find the Target Application 'io.github.awelusl20.velo'
+    t =   100.68s Added attachment named '4-ride-summary'
+    t =   100.68s Tap "History" Link
+    t =   100.68s     Wait for io.github.awelusl20.velo to idle
+    t =   100.69s     Find the "History" Link
+    t =   100.85s     Check for interrupting elements affecting "History" Link
+    t =   101.07s     Synthesize event
+    t =   101.51s     Wait for io.github.awelusl20.velo to idle
+    t =   101.52s Waiting 10.0s for Any (First Match) to exist
+    t =   102.57s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =   102.57s         Checking existence of `Any (First Match)`
+    t =   102.73s Find the Target Application 'io.github.awelusl20.velo'
+    t =   103.08s Added attachment named '5-history'
+    t =   103.08s Tap "Profile" Link
+    t =   103.08s     Wait for io.github.awelusl20.velo to idle
+    t =   103.09s     Find the "Profile" Link
+    t =   103.22s     Check for interrupting elements affecting "Profile" Link
+    t =   103.32s     Synthesize event
+    t =   103.69s     Wait for io.github.awelusl20.velo to idle
+    t =   103.70s Waiting 10.0s for Any (First Match) to exist
+    t =   104.75s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =   104.76s         Checking existence of `Any (First Match)`
+    t =   104.97s Find the Target Application 'io.github.awelusl20.velo'
+    t =   105.28s Added attachment named '6-profile'
+    t =   105.28s Tear Down
+Test Case '-[VeloUITests.RideTests testRideAndSaveToHealth]' passed (105.734 seconds).
+Test Suite 'RideTests' passed at 2026-12-17 22:19:31.375.
+	 Executed 1 test, with 0 failures (0 unexpected) in 105.734 (105.736) seconds
+Test Suite 'VeloUITests.xctest' passed at 2026-12-17 22:19:31.376.
+	 Executed 1 test, with 0 failures (0 unexpected) in 105.734 (105.738) seconds
+Test Suite 'All tests' passed at 2026-12-17 22:19:31.377.
+	 Executed 1 test, with 0 failures (0 unexpected) in 105.734 (105.742) seconds
+2026-12-17 22:19:34.623 xcodebuild[1453:7701] [MT] IDETestOperationsObserverDebug: 338.926 elapsed -- Testing started completed.
+2026-12-17 22:19:34.627 xcodebuild[1453:7701] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-12-17 22:19:34.632 xcodebuild[1453:7701] [MT] IDETestOperationsObserverDebug: 338.926 sec, +338.926 sec -- end
+
+Test session results, code coverage, and logs:
+	/Users/runner/work/velo/velo/out/result.xcresult
+
+** TEST SUCCEEDED **
+
+Testing started
