@@ -1,0 +1,62 @@
+# Xcode project description. On GitHub's Macs, `xcodegen` turns this into Velo.xcodeproj.
+name: Velo
+options:
+  bundleIdPrefix: io.github.awelusl20
+  deploymentTarget:
+    iOS: "16.0"
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    MARKETING_VERSION: "1.0"
+    CURRENT_PROJECT_VERSION: "1"
+    TARGETED_DEVICE_FAMILY: "1"
+targets:
+  Velo:
+    type: application
+    platform: iOS
+    sources:
+      - App
+      - path: ../index.html
+        buildPhase: resources
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: io.github.awelusl20.velo
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        CODE_SIGN_STYLE: Automatic
+    entitlements:
+      path: Support/Velo.entitlements
+      properties:
+        com.apple.developer.healthkit: true
+        com.apple.developer.healthkit.access: []
+    info:
+      path: Support/Info.plist
+      properties:
+        CFBundleDisplayName: Vélo
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        LSRequiresIPhoneOS: true
+        ITSAppUsesNonExemptEncryption: false
+        UILaunchScreen: {}
+        UIBackgroundModes: [bluetooth-central]
+        UIRequiredDeviceCapabilities: [bluetooth-le]
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+          - UIInterfaceOrientationLandscapeLeft
+          - UIInterfaceOrientationLandscapeRight
+        NSBluetoothAlwaysUsageDescription: Vélo connects to your exercise bike and heart rate strap to record your rides.
+        NSHealthUpdateUsageDescription: Vélo saves each ride to Apple Health as a cycling workout, with distance, calories, heart rate, power, cadence and speed.
+        NSHealthShareUsageDescription: Vélo only writes your rides to Apple Health. It does not read your Health data.
+  VeloUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    sources: [UITests]
+    dependencies:
+      - target: Velo
+schemes:
+  Velo:
+    build:
+      targets:
+        Velo: all
+        VeloUITests: [test]
+    test:
+      targets: [VeloUITests]
