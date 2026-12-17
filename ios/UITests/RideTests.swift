@@ -37,15 +37,22 @@ final class RideTests: XCTestCase {
 
         app.buttons["Finish and save"].tap()
 
-        // First ride: iOS asks which data Vélo may write to Apple Health.
+        // First ride: iOS asks which data Vélo may write to Apple Health. The sheet can take a while to
+        // appear, so keep looking for it until the ride page says it is in Apple Health.
         let turnOnAll = app.staticTexts["Turn On All"]
-        if turnOnAll.waitForExistence(timeout: 15) {
-            shot("3-health-permission")
-            turnOnAll.tap()
-            app.buttons["Allow"].firstMatch.tap()
+        let saved = text("In Apple Health")
+        let deadline = Date().addingTimeInterval(90)
+        while Date() < deadline && !saved.exists {
+            if turnOnAll.exists {
+                shot("3-health-permission")
+                turnOnAll.tap()
+                let allow = app.buttons["Allow"].firstMatch
+                if allow.waitForExistence(timeout: 10) { allow.tap() }
+            }
+            sleep(1)
         }
-        XCTAssert(text("Saved to Apple Health.").waitForExistence(timeout: 20), "ride was not saved to Apple Health")
-        sleep(4)
+        XCTAssert(saved.waitForExistence(timeout: 5), "ride was not saved to Apple Health")
+        sleep(2)
         shot("4-ride-summary")
 
         app.links["History"].tap()
